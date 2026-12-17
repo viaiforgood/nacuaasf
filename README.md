@@ -1,6 +1,6 @@
 # NACUAANC Website
 
-The official website for the **North America Colleges and Universities Alumni Alliance, Northern California Chapter** (北美高校联盟北加州分会 / 北加高校联盟).
+The official website for the **North America Colleges and Universities Alumni Alliance, Northern California Chapter** (北美高校联盟北加州分会 / 北高联北加).
 
 ## Tech Stack
 * **Framework**: Astro (v6)
