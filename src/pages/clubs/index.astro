@@ -48,10 +48,17 @@ const description = '北美高校联盟旧金山分会与硅谷分会三大校�
               <div class="w-12 h-12 rounded-2xl bg-slate-800 text-2xl flex items-center justify-center border border-slate-700 shadow-inner group-hover:scale-105 transition-transform">
                 <span>{club.emoji}</span>
               </div>
-              <a href={`mailto:${club.directorEmail}`} class="px-2.5 py-1 rounded-full text-[11px] font-medium bg-blue-600/10 text-blue-400 border border-blue-500/20 hover:border-blue-400 transition-colors flex items-center gap-x-1">
-                <i class="fa-regular fa-user text-[10px]"></i>
-                <span>{club.directorZh}</span>
-              </a>
+              {club.directorEmail ? (
+                <a href={`mailto:${club.directorEmail}`} class="px-2.5 py-1 rounded-full text-[11px] font-medium bg-blue-600/10 text-blue-400 border border-blue-500/20 hover:border-blue-400 transition-colors flex items-center gap-x-1">
+                  <i class="fa-regular fa-user text-[10px]"></i>
+                  <span>{club.directorZh}</span>
+                </a>
+              ) : (
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-800/60 text-slate-300 border border-slate-700/60 flex items-center gap-x-1">
+                  <i class="fa-regular fa-user text-[10px]"></i>
+                  <span>{club.directorZh}</span>
+                </span>
+              )}
             </div>
 
             <!-- Club Names -->
@@ -125,8 +132,13 @@ const description = '北美高校联盟旧金山分会与硅谷分会三大校�
         
         
         <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-4 space-y-1.5">
+          <div class="font-bold text-white text-sm">Sarah LI</div>
+          <div class="text-slate-400 text-[11px]">副会长 / 网球俱乐部主席</div>
+          
+        </div>
+        <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-4 space-y-1.5">
           <div class="font-bold text-white text-sm">Wenhai Zheng</div>
-          <div class="text-slate-400 text-[11px]">秘书长 / 网球俱乐部总监</div>
+          <div class="text-slate-400 text-[11px]">秘书长</div>
           
         </div>
         <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-4 space-y-1.5">

@@ -283,10 +283,17 @@ const t = useTranslations(lang);
               <div class="w-12 h-12 rounded-2xl bg-slate-800 text-2xl flex items-center justify-center border border-slate-700 shadow-inner group-hover:scale-105 transition-transform">
                 <span>{club.emoji}</span>
               </div>
-              <a href={`mailto:${club.directorEmail}`} class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-blue-600/10 text-blue-400 border border-blue-500/20 hover:border-blue-400 transition-colors flex items-center gap-x-1">
-                <i class="fa-regular fa-user text-[10px]"></i>
-                <span>{lang === 'en' ? club.directorEn : lang === 'zh-TW' ? club.directorTw : club.directorZh}</span>
-              </a>
+              {club.directorEmail ? (
+                <a href={`mailto:${club.directorEmail}`} class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-blue-600/10 text-blue-400 border border-blue-500/20 hover:border-blue-400 transition-colors flex items-center gap-x-1">
+                  <i class="fa-regular fa-user text-[10px]"></i>
+                  <span>{lang === 'en' ? club.directorEn : lang === 'zh-TW' ? club.directorTw : club.directorZh}</span>
+                </a>
+              ) : (
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-800/60 text-slate-300 border border-slate-700/60 flex items-center gap-x-1">
+                  <i class="fa-regular fa-user text-[10px]"></i>
+                  <span>{lang === 'en' ? club.directorEn : lang === 'zh-TW' ? club.directorTw : club.directorZh}</span>
+                </span>
+              )}
             </div>
 
             <div class="mb-2">
@@ -1107,7 +1114,7 @@ const t = useTranslations(lang);
             Whether you have been to, are currently in, or plan to visit Northern California for study, employment, business, or leisure, NACUAASF warmly welcomes your joining to contribute to our alliance together. Everyone for me, me for everyone, mutual support, and mutual benefit for all.
           </p>
           <p>
-            NACUAASF will continue to partner with the AI Venture and Impact Club, Zhejiang University Alumni Association of North Carolina, ZJU AI Agent, and AI Agent Alliance to continue providing you with exciting lectures and activities.
+            NACUAASF will continue to partner with NACUAA Northern California &amp; Silicon Valley Chapters to provide San Francisco &amp; Bay Area university alumni with engaging lectures, sports, and community activities.
           </p>
         </>
       ) : lang === 'zh-TW' ? (
@@ -1119,7 +1126,7 @@ const t = useTranslations(lang);
             無論您過去、現在或計劃前來北加州求學、就業、商務或遊玩，北美高校聯盟舊金山分會都熱忱歡迎您的加盟，共同為聯盟添磚加瓦。人人為我，我為人人，互助互利，惠及大家。
           </p>
           <p>
-            北美高校聯盟舊金山分會將繼續聯合AI創業俱樂部、北卡浙大校友會和浙大智能體與AI智能體聯盟，為大家持續提供精彩紛呈的講座等活動。
+            北美高校聯盟舊金山分會將繼續攜手北加州分會與矽谷分會，為舊金山與灣區廣大高校校友持續提供精彩紛呈的各類活動與聯誼服務。
           </p>
         </>
       ) : (
@@ -1131,7 +1138,7 @@ const t = useTranslations(lang);
             无论您过去、现在或计划前来北加州求学、就业、商务或游玩，北美高校联盟旧金山分会都热忱欢迎您的加盟，共同为联盟添砖加瓦。人人为我，我为人人，互助互利，惠及大家。
           </p>
           <p>
-            北美高校联盟旧金山分会将继续联合AI创业公益俱乐部、北卡浙大校友会和浙大智能体与AI智能体联盟，为大家持续提供精彩纷呈的讲座等活动。
+            北美高校联盟旧金山分会将继续携手北加州分会与硅谷分会，为旧金山与湾区广大高校校友持续提供精彩纷呈的各类活动与联谊服务。
           </p>
         </>
       )}

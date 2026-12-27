@@ -20,19 +20,19 @@
 /zh-TW/run https://hike.weiai.ai/zh-TW/ 301
 /zh-TW/run/* https://hike.weiai.ai/zh-TW/ 301
 
-/golf https://golf.weiai.ai/ 301
-/golf/* https://golf.weiai.ai/ 301
-/en/golf https://golf.weiai.ai/en/ 301
-/en/golf/* https://golf.weiai.ai/en/ 301
-/zh-TW/golf https://golf.weiai.ai/zh-TW/ 301
-/zh-TW/golf/* https://golf.weiai.ai/zh-TW/ 301
+/golf https://clubs.weiai.ai/ 301
+/golf/* https://clubs.weiai.ai/ 301
+/en/golf https://clubs.weiai.ai/en/ 301
+/en/golf/* https://clubs.weiai.ai/en/ 301
+/zh-TW/golf https://clubs.weiai.ai/zh-TW/ 301
+/zh-TW/golf/* https://clubs.weiai.ai/zh-TW/ 301
 
-/garden https://garden.weiai.ai/ 301
-/garden/* https://garden.weiai.ai/ 301
-/en/garden https://garden.weiai.ai/en/ 301
-/en/garden/* https://garden.weiai.ai/en/ 301
-/zh-TW/garden https://garden.weiai.ai/zh-TW/ 301
-/zh-TW/garden/* https://garden.weiai.ai/zh-TW/ 301
+/garden https://clubs.weiai.ai/ 301
+/garden/* https://clubs.weiai.ai/ 301
+/en/garden https://clubs.weiai.ai/en/ 301
+/en/garden/* https://clubs.weiai.ai/en/ 301
+/zh-TW/garden https://clubs.weiai.ai/zh-TW/ 301
+/zh-TW/garden/* https://clubs.weiai.ai/zh-TW/ 301
 
 /music https://sing.weiai.ai/ 301
 /music/* https://sing.weiai.ai/ 301
