@@ -1,4 +1,4 @@
-# Moved clubs -> *.weiai.ai (Clubs by VI AI Foundation & VI AI for Good Foundation) and nacuaa.ai
+# Moved clubs -> *.weiai.ai (Clubs by VI AI Foundation & VI AI for Good Foundation)
 /aimedia https://media.weiai.ai/ 301
 /aimedia/* https://media.weiai.ai/ 301
 /en/aimedia https://media.weiai.ai/en/ 301
@@ -41,12 +41,12 @@
 /zh-TW/music https://sing.weiai.ai/zh-TW/ 301
 /zh-TW/music/* https://sing.weiai.ai/zh-TW/ 301
 
-/ai https://nacuaa.ai/ 301
-/ai/* https://nacuaa.ai/ 301
-/en/ai https://nacuaa.ai/en/ 301
-/en/ai/* https://nacuaa.ai/en/ 301
-/zh-TW/ai https://nacuaa.ai/zh-TW/ 301
-/zh-TW/ai/* https://nacuaa.ai/zh-TW/ 301
+/ai https://ai.weiai.ai/ 301
+/ai/* https://ai.weiai.ai/ 301
+/en/ai https://ai.weiai.ai/en/ 301
+/en/ai/* https://ai.weiai.ai/en/ 301
+/zh-TW/ai https://ai.weiai.ai/zh-TW/ 301
+/zh-TW/ai/* https://ai.weiai.ai/zh-TW/ 301
 
 # 301 Redirect old 2026-12-05 forum path to unified new path
 /posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301
