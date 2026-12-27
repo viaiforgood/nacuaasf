@@ -96,9 +96,9 @@ const isWaiverPage = path.includes('/waiver');
       (function() {
         const pathname = window.location.pathname;
         if (pathname === '/run' || pathname === '/run/') {
-          window.location.replace('/hike/' + window.location.search);
+          window.location.replace('https://hike.weiai.ai/' + window.location.search);
         } else if (pathname.startsWith('/run/')) {
-          window.location.replace(pathname.replace(/^\/run\//, '/hike/') + window.location.search);
+          window.location.replace('https://hike.weiai.ai/' + window.location.search);
         }
       })();
     </script>

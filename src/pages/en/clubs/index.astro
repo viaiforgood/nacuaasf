@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { CLUBS_DATA } from '../../../data/clubs';
 
 const title = 'Alumni Clubs Directory | NACUAASF';
-const description = 'Official directory of the 9 alumni clubs organized by the North America Colleges and Universities Alumni Alliance, Northern California Chapter.';
+const description = 'Official directory of the 3 alumni clubs organized by the North America Colleges and Universities Alumni Alliance, Northern California Chapter.';
 ---
 
 <BaseLayout lang="en" title={title} description={description} path="/en/clubs/">
@@ -14,14 +14,14 @@ const description = 'Official directory of the 9 alumni clubs organized by the N
         <span>CLUBS DIRECTORY</span>
       </div>
       <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-white leading-tight mb-4 heading-font">
-        🏆 9 Alumni Theme Clubs
+        🏆 3 Alumni Theme Clubs
       </h1>
       <p class="text-slate-300 text-base md:text-lg leading-relaxed max-w-3xl">
-        To enrich the lives of university alumni and friends across the San Francisco Bay Area, Northern California, and Silicon Valley, NACUAASF operates 9 theme clubs. <strong>Official club names are used externally, while existing WeChat group names are used for joining groups</strong>.
+        To enrich the lives of university alumni and friends across the San Francisco Bay Area, Northern California, and Silicon Valley, NACUAASF operates 3 theme clubs. <strong>Official club names are used externally, while existing WeChat group names are used for joining groups</strong>.
       </p>
     </header>
 
-    <!-- Clubs Grid (9 Clubs) -->
+    <!-- Clubs Grid (3 Clubs) -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
       {CLUBS_DATA.map((club, idx) => (
         <div class="bg-slate-900/50 border border-slate-800/80 rounded-3xl p-6 flex flex-col justify-between hover:border-blue-500/40 hover:bg-slate-900/70 transition-all duration-300 group shadow-xl">
@@ -110,7 +110,7 @@ const description = 'Official directory of the 9 alumni clubs organized by the N
         </div>
         <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-4 space-y-1.5">
           <div class="font-bold text-white text-sm">Xiaoyan Wan</div>
-          <div class="text-slate-400 text-[11px]">President of Media & Communications Committee / Club Director</div>
+          <div class="text-slate-400 text-[11px]">President of Media & Communications Committee</div>
           
         </div>
       </div>

@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { CLUBS_DATA } from '../../../data/clubs';
 
 const title = '校友俱樂部總覽 | 北美高校聯盟舊金山分會 (NACUAASF)';
-const description = '北美高校聯盟舊金山分會與矽谷分會九大校友俱樂部總覽：掼蛋、健行、匹克球、高爾夫、網球、音樂玩樂、園藝團購、AI創業公益及AI影音創意俱樂部。';
+const description = '北美高校聯盟舊金山分會與矽谷分會三大校友俱樂部總覽：摜蛋俱樂部、匹克球俱樂部與網球俱樂部。';
 ---
 
 <BaseLayout lang="zh-TW" title={title} description={description} path="/zh-TW/clubs/">
@@ -14,14 +14,14 @@ const description = '北美高校聯盟舊金山分會與矽谷分會九大校�
         <span>CLUBS DIRECTORY</span>
       </div>
       <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-white leading-tight mb-4 heading-font">
-        🏆 舊金山與北加州九大校友俱樂部
+        🏆 舊金山與北加州三大校友俱樂部
       </h1>
       <p class="text-slate-300 text-base md:text-lg leading-relaxed max-w-3xl">
-        為豐富舊金山灣區、北加州與矽谷廣大高校校友及親友的業餘生活，北美高校聯盟舊金山分會與矽谷分會統籌建立九大主題俱樂部。<strong>對外使用正式俱樂部名，進群使用現成微信群名</strong>。
+        為豐富舊金山灣區、北加州與矽谷廣大高校校友及親友的業餘生活，北美高校聯盟舊金山分會與矽谷分會統籌建立三大主題俱樂部。<strong>對外使用正式俱樂部名，進群使用現成微信群名</strong>。
       </p>
     </header>
 
-    <!-- Clubs Grid (9 Clubs) -->
+    <!-- Clubs Grid (3 Clubs) -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
       {CLUBS_DATA.map((club, idx) => (
         <div class="bg-slate-900/50 border border-slate-800/80 rounded-3xl p-6 flex flex-col justify-between hover:border-blue-500/40 hover:bg-slate-900/70 transition-all duration-300 group shadow-xl">

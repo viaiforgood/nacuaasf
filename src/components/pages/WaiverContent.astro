@@ -76,15 +76,9 @@ const t = useTranslations(lang);
           </label>
           <select id="club-select" name="club" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-slate-200 focus:outline-none focus:border-blue-500 transition-colors">
             <option value="general">{lang === "en" ? "NACUAASF General Activity" : "北美高校联盟旧金山分会 · 综合活动"}</option>
-            <option value="run">健行俱乐部 (Hiking / ChaseWind)</option>
             <option value="guandan">掼蛋俱乐部 (Guandan Club)</option>
             <option value="tennis">网球俱乐部 (Tennis Club)</option>
             <option value="pickleball">匹克球俱乐部 (Pickleball Club)</option>
-            <option value="golf">高尔夫俱乐部 (Golf Club)</option>
-            <option value="music">音乐玩乐俱乐部 (Music Fun Club)</option>
-            <option value="garden">园艺团购俱乐部 (Garden Club)</option>
-            <option value="ai">AI创业公益俱乐部 (AI Venture & Impact)</option>
-            <option value="aimedia">AI影音创意俱乐部 (AI Creative Media)</option>
             <option value="other">{lang === "en" ? "Other Club / Custom Organization" : lang === "zh-TW" ? "其他俱樂部 / 自訂組織" : "其他俱乐部 / 自定义组织"}</option>
           </select>
           <div id="custom-club-container" class="hidden mt-2.5 space-y-1">
@@ -105,7 +99,7 @@ const t = useTranslations(lang);
           <label class="block text-slate-300 font-medium mb-1.5" for="activity-name">
             {lang === "en" ? "Activity Name" : "活动名称"} *
           </label>
-          <input type="text" id="activity-name" name="activityName" required placeholder="如：北加硅谷周末健行活动" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-slate-200 focus:outline-none focus:border-blue-500 transition-colors" />
+          <input type="text" id="activity-name" name="activityName" required placeholder="如：北加硅谷网球练习 / 匹克球联谊赛" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-slate-200 focus:outline-none focus:border-blue-500 transition-colors" />
         </div>
       </div>
     </div>
@@ -361,18 +355,12 @@ const t = useTranslations(lang);
   const customClubInput = document.getElementById("custom-club-name") as HTMLInputElement;
   const activityInput = document.getElementById("activity-name") as HTMLInputElement;
 
-  const validClubs = ["run", "guandan", "tennis", "pickleball", "golf", "music", "garden", "ai", "aimedia", "general"];
+  const validClubs = ["guandan", "tennis", "pickleball", "general"];
 
   const clubNames: Record<string, string> = {
-    run: "北加硅谷追风健行活动",
     guandan: "北加硅谷掼蛋友谊赛",
     tennis: "北加硅谷网球练习与双打赛",
-    pickleball: "北加硅谷匹克球体验与联谊赛",
-    golf: "北加硅谷高尔夫联谊活动",
-    music: "音乐玩乐聚会与卡拉OK",
-    garden: "湾区庭院园艺交流会",
-    ai: "AI创业公益研讨沙龙",
-    aimedia: "AI影音创意研讨与交流"
+    pickleball: "北加硅谷匹克球体验与联谊赛"
   };
 
   function updateCustomClubVisibility() {

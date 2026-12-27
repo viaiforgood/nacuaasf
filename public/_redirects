@@ -1,10 +1,52 @@
-# Specific path redirects on sf.nacuaa.ai: /run -> /hike
-/run /hike 301
-/run/* /hike/:splat 301
-/en/run /en/hike 301
-/en/run/* /en/hike/:splat 301
-/zh-TW/run /zh-TW/hike 301
-/zh-TW/run/* /zh-TW/hike/:splat 301
+# Moved clubs -> *.weiai.ai (Clubs by VI AI Foundation & VI AI for Good Foundation) and nacuaa.ai
+/aimedia https://media.weiai.ai/ 301
+/aimedia/* https://media.weiai.ai/ 301
+/en/aimedia https://media.weiai.ai/en/ 301
+/en/aimedia/* https://media.weiai.ai/en/ 301
+/zh-TW/aimedia https://media.weiai.ai/zh-TW/ 301
+/zh-TW/aimedia/* https://media.weiai.ai/zh-TW/ 301
+
+/hike https://hike.weiai.ai/ 301
+/hike/* https://hike.weiai.ai/ 301
+/en/hike https://hike.weiai.ai/en/ 301
+/en/hike/* https://hike.weiai.ai/en/ 301
+/zh-TW/hike https://hike.weiai.ai/zh-TW/ 301
+/zh-TW/hike/* https://hike.weiai.ai/zh-TW/ 301
+
+/run https://hike.weiai.ai/ 301
+/run/* https://hike.weiai.ai/ 301
+/en/run https://hike.weiai.ai/en/ 301
+/en/run/* https://hike.weiai.ai/en/ 301
+/zh-TW/run https://hike.weiai.ai/zh-TW/ 301
+/zh-TW/run/* https://hike.weiai.ai/zh-TW/ 301
+
+/golf https://golf.weiai.ai/ 301
+/golf/* https://golf.weiai.ai/ 301
+/en/golf https://golf.weiai.ai/en/ 301
+/en/golf/* https://golf.weiai.ai/en/ 301
+/zh-TW/golf https://golf.weiai.ai/zh-TW/ 301
+/zh-TW/golf/* https://golf.weiai.ai/zh-TW/ 301
+
+/garden https://garden.weiai.ai/ 301
+/garden/* https://garden.weiai.ai/ 301
+/en/garden https://garden.weiai.ai/en/ 301
+/en/garden/* https://garden.weiai.ai/en/ 301
+/zh-TW/garden https://garden.weiai.ai/zh-TW/ 301
+/zh-TW/garden/* https://garden.weiai.ai/zh-TW/ 301
+
+/music https://sing.weiai.ai/ 301
+/music/* https://sing.weiai.ai/ 301
+/en/music https://sing.weiai.ai/en/ 301
+/en/music/* https://sing.weiai.ai/en/ 301
+/zh-TW/music https://sing.weiai.ai/zh-TW/ 301
+/zh-TW/music/* https://sing.weiai.ai/zh-TW/ 301
+
+/ai https://nacuaa.ai/ 301
+/ai/* https://nacuaa.ai/ 301
+/en/ai https://nacuaa.ai/en/ 301
+/en/ai/* https://nacuaa.ai/en/ 301
+/zh-TW/ai https://nacuaa.ai/zh-TW/ 301
+/zh-TW/ai/* https://nacuaa.ai/zh-TW/ 301
 
 # 301 Redirect old 2026-12-05 forum path to unified new path
 /posts/2026-12-05-nacuaa-inaugural-ai-education-research-career-forum /posts/2026-12-05-inaugural-ai-science-education-career-forum/ 301

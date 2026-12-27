@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { CLUBS_DATA } from '../../data/clubs';
 
 const title = '校友俱乐部总览 | 北美高校联盟旧金山分会 (NACUAASF)';
-const description = '北美高校联盟旧金山分会与硅谷分会九大校友俱乐部总览：掼蛋、健行、匹克球、高尔夫、网球、音乐玩乐、园艺团购、AI创业公益及AI影音创意俱乐部。';
+const description = '北美高校联盟旧金山分会与硅谷分会三大校友俱乐部总览：掼蛋俱乐部、匹克球俱乐部与网球俱乐部。';
 ---
 
 <BaseLayout lang="zh-CN" title={title} description={description} path="/clubs/">
@@ -14,10 +14,10 @@ const description = '北美高校联盟旧金山分会与硅谷分会九大校�
         <span>CLUBS DIRECTORY</span>
       </div>
       <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-white leading-tight mb-4 heading-font">
-        🏆 旧金山与北加州九大校友俱乐部
+        🏆 旧金山与北加州三大校友俱乐部
       </h1>
       <p class="text-slate-300 text-base md:text-lg leading-relaxed max-w-3xl">
-        为丰富旧金山湾区、北加州与硅谷广大高校校友及亲友的业余生活，北美高校联盟旧金山分会与硅谷分会统筹建立九大主题俱乐部。<strong>对外使用正式俱乐部名，进群使用现成微信群名</strong>。
+        为丰富旧金山湾区、北加州与硅谷广大高校校友及亲友的业余生活，北美高校联盟旧金山分会与硅谷分会统筹建立三大主题俱乐部。<strong>对外使用正式俱乐部名，进群使用现成微信群名</strong>。
       </p>
     </header>
 
@@ -38,7 +38,7 @@ const description = '北美高校联盟旧金山分会与硅谷分会九大校�
       </a>
     </div>
 
-    <!-- Clubs Grid (9 Clubs) -->
+    <!-- Clubs Grid (3 Clubs) -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
       {CLUBS_DATA.map((club, idx) => (
         <div class="bg-slate-900/50 border border-slate-800/80 rounded-3xl p-6 flex flex-col justify-between hover:border-blue-500/40 hover:bg-slate-900/70 transition-all duration-300 group shadow-xl">
